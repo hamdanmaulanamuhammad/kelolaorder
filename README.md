@@ -23,6 +23,11 @@ I'm the main developer of the store app, plus parts of the platform console that
 
 ## Stack
 
-Laravel · Livewire · Octane · Tailwind CSS · MySQL
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cphp%2Ctailwind%2Cmysql&theme=dark">
+  <img src="https://skillicons.dev/icons?i=laravel%2Cphp%2Ctailwind%2Cmysql&theme=light" alt="Laravel, PHP, Tailwind CSS, MySQL">
+</picture>
+
+<sub>Also: Livewire, Octane</sub>
 
 > Source code is private and owned by ShidiqCorp. This repository is a project overview.
