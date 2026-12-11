@@ -16,10 +16,17 @@ Multi-tenant POS and order management for online sellers. Each store gets a cash
 - Shipping rates through KiriminAja
 - Store wallets, affiliate codes, and commissions
 - WhatsApp notifications for new orders and payments
+- MCP server for the blog, so AI assistants like Claude can draft, illustrate, schedule, and publish articles
 
 ## What I worked on
 
 I'm the main developer of the store app, plus parts of the platform console that manages stores, suspensions, and billing.
+
+On the platform side I also built the **MCP server** for KelolaOrder's blog. It lets an AI assistant work on articles directly:
+
+- Tools to list, create, update, and delete articles, reuse existing tags, and upload images
+- Named access tokens managed from the platform console
+- Every change made through MCP is recorded in the admin audit log
 
 ## Stack
 
